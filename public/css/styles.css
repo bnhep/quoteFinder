@@ -1,0 +1,231 @@
+:root {
+    --platinum: #e7ecefff;
+    --dusk-blue: #274c77ff;
+    --steel-blue: #6096baff;
+    --icy-blue: #a3cef1ff;
+    --grey-olive: #8b8c89ff;
+    --copper: #b57f50ff;
+    --vibrant-coral: #f05d5eff;
+    --jet-black: #223843ff;
+    --platinum: #eff1f3ff;
+    --dust-grey: #dbd3d8ff;
+    --desert-sand: #d8b4a0ff;
+    --burnt-peach: #d77a61ff;
+    --copper: #a8763eff;
+    --blushed-brick: #c83e4dff;
+    --sea-green: #519872ff;
+}
+
+
+
+/********************** Selectors for footer **********************/
+body {
+    background: aliceblue;
+    font-family: "Roboto Serif", serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+    font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "CTRS" 0;
+}
+
+footer {
+    text-align: center;
+    margin: 0 auto;
+    font-size: 0.8em;
+    color: #4c4d4c;
+    padding: 25px;
+}
+
+.footer_logo {
+    padding: 5px;
+    margin: 0 auto;    
+    width: 300px;
+    height: auto;
+}
+
+header {
+    color: var(--jet-black);
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-image: linear-gradient(to right, var(--platinum)25%, var(--steel-blue)75%);
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    backdrop-filter: blur(6px) saturate(110%);
+}
+
+header h1 {
+    color: var(--dusk-blue);
+    font-family: "Merriweather", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+
+.modal-header, .modal-footer {
+    background-image: linear-gradient(to right, var(--platinum)25%, var(--steel-blue)75%) !important;
+}
+
+.modal-body {
+    background-color: aliceblue !important;
+}
+
+#main-card {
+    background-color: white;
+    width: auto;
+    height: auto;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-content:center;
+    align-items:flex-start;
+    gap: 40px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+#quote-card {
+    text-align: left;
+    margin: 0 auto;
+    display: block;
+    background-color: white;
+}
+
+nav a:visited {
+    color: var(--dusk-blue);
+    text-decoration: none;
+}
+
+nav a, nav a:after, nav a:before {
+    color: var(--dusk-blue);
+    /* border: solid 2px white; */
+    font-family: "Roboto Serif", serif;
+    font-optical-sizing: auto;
+    font-weight: bolder;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0,
+        "wdth" 100,
+        "CTRS" 0;
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-right: 15px;
+    margin-left: 15px;
+    transition: all .5s;
+}
+
+nav {
+    text-align: center;
+    padding: 20px;
+    background-color: aliceblue;
+}
+
+nav a {
+    position: relative;
+    padding-bottom: 5px;
+    white-space: nowrap;
+    flex-wrap: wrap;
+}
+
+nav a:after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width: 0%;
+    content: '.';
+    color: transparent;
+    background: var(--dusk-blue);
+    height: 2px;
+}
+
+nav a:hover:after {
+    width: 100%;
+}
+
+nav a:hover {
+    color: var(--dusk-blue);
+    font-family: "Roboto Serif", serif;
+    font-optical-sizing: auto;
+    font-weight: bolder;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0,
+        "wdth" 100,
+        "CTRS" 0;
+    transition: all .10s;
+}
+
+nav a.active {
+    color: var(--dusk-blue);
+    font-weight: bolder;
+    text-decoration: solid;
+    transition: all .5s;
+}
+
+#keyword-card, #author-card, #category-card, #likes-card {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 40px;
+}
+
+
+input[type="text"], input[type="number"] {
+    background-color: aliceblue;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px !important;
+}
+
+select {
+    background-color: aliceblue !important;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px !important;
+}
+
+#quote-card {
+    width: 100%;
+    padding: 40px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-content: center;
+    align-items: center;
+}
+
+#quote-container {
+    background-color: var(--platinum);
+    width: 50%;
+    height: auto;
+    margin: 20px;
+    border: #4c4d4c solid 1px;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+input[type="number"] {
+    width: 170px !important;
+    height: auto;
+}
+
+.btn-outline-success {
+    margin-left: 10px !important;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px !important;
+}
+
+.input-group-text {
+    color: var(--jet-black) !important;
+    font-weight: bold;
+    background-color: var(--steel-blue) !important;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px !important;
+}

@@ -1,0 +1,73 @@
+<%- include('partials/head.ejs') %> 
+
+    <body>
+        <header>
+            <h1>Quote Finder</h1>
+        </header>
+        <%- include('partials/nav.ejs') %> 
+    <div id="main-card">
+        <!-- SEARCH BY KEYWORD -->
+        <div id="keyword-card">
+        <form action="/searchByKeyword">
+            <div class="input-group">
+                <span class="input-group-text">Keyword:</span>
+                <input type="text" class="form-control" name="keyword" placeholder="Enter a keyword ">
+                <button class="btn btn-outline-success">Search by Keyword</button>
+            </div>
+        </form>
+        </div>
+
+        <div id="author-card">
+        <form action="/searchByAuthor">
+            <div class="input-group">
+            <span class="input-group-text">Author:</span>
+
+            <select name="authorId" class="form-select">
+                <% for (author of authors) { %>
+                <option value="<%= author.authorId %>">
+                    <%= author.firstName %> <%= author.lastName %>
+                </option>
+                <% } %>
+            </select>
+
+            <button class="btn btn-outline-success">Search by Author</button>
+            </div>
+        </form>
+        </div>
+       
+        <div id="category-card">
+        <form action="/searchByCategory">
+            <div class="input-group">
+            <span class="input-group-text">Category:</span>
+
+            <select name="category" class="form-select">
+                <% for (category of categories) { %>
+                <option value="<%= category.category %>">
+                    <%= category.category %>
+                </option>
+                <% } %>
+            </select>
+
+            <button class="btn btn-outline-success">Search by Category</button>
+            </div>
+        </form>
+        </div>
+
+        <div id="likes-card">
+        <form action="/searchByLikes">
+            <div class="input-group">
+            <span class="input-group-text">Likes:</span>
+
+            <input type="number" name="minLikes" class="form-control" placeholder="Min" required>
+            <input type="number" name="maxLikes" class="form-control" placeholder="Max" required>
+
+            <button class="btn btn-outline-success">Search by Likes</button>
+            </div>
+        </form>
+        </div>
+
+    </div>
+        <%- include('partials/footer.ejs') %> 
+    </body>
+
+</html>
